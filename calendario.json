@@ -1,0 +1,742 @@
+{
+"semestres": [
+{
+"id": "2026.1",
+"inicio": "2026-02-24",
+"termino": "2026-07-10"
+},
+{
+"id": "2026.2",
+"inicio": "2026-08-03",
+"termino": "2026-12-18"
+}
+],
+"eventos": [
+{
+"data": "2026-01-01",
+"tipo": "feriado",
+"descricao": "Confraternização Universal",
+"semestre": null
+},
+{
+"data": "2026-01-03",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": null
+},
+{
+"data": "2026-01-19",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-20",
+"tipo": "feriado",
+"descricao": "Dia do Católico",
+"semestre": null
+},
+{
+"data": "2026-01-20",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-21",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-22",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-23",
+"tipo": "feriado",
+"descricao": "Dia do Evangélico",
+"semestre": null
+},
+{
+"data": "2026-01-23",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-24",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-25",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-26",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-27",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-28",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-29",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-30",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-01-31",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-01",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-02",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-03",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-04",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-05",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-06",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-07",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-08",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-09",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-10",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-11",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-12",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-13",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-14",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-15",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-16",
+"tipo": "ponto_facultativo",
+"descricao": "Carnaval",
+"semestre": null
+},
+{
+"data": "2026-02-16",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-17",
+"tipo": "ponto_facultativo",
+"descricao": "Carnaval",
+"semestre": null
+},
+{
+"data": "2026-02-17",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-02-18",
+"tipo": "ponto_facultativo",
+"descricao": "Cinzas",
+"semestre": null
+},
+{
+"data": "2026-02-19",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-02-20",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-02-23",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-02-24",
+"tipo": "letivo",
+"descricao": "Início do semestre letivo 2026.1",
+"semestre": "2026.1"
+},
+{
+"data": "2026-03-07",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-03-08",
+"tipo": "feriado",
+"descricao": "Dia Internacional da Mulher",
+"semestre": "2026.1"
+},
+{
+"data": "2026-03-28",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-04-03",
+"tipo": "feriado",
+"descricao": "Sexta-feira da Paixão",
+"semestre": "2026.1"
+},
+{
+"data": "2026-04-08",
+"tipo": "feriado",
+"descricao": "Dia da Morte do Padre Paolino Maria Baldassari",
+"semestre": "2026.1"
+},
+{
+"data": "2026-04-20",
+"tipo": "ponto_facultativo",
+"descricao": "Ponto facultativo não letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-04-21",
+"tipo": "feriado",
+"descricao": "Tiradentes",
+"semestre": "2026.1"
+},
+{
+"data": "2026-04-25",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-05-01",
+"tipo": "feriado",
+"descricao": "Dia do Trabalho",
+"semestre": "2026.1"
+},
+{
+"data": "2026-05-09",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-05-30",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-06-04",
+"tipo": "ponto_facultativo",
+"descricao": "Corpus Christi (ponto facultativo letivo)",
+"semestre": "2026.1"
+},
+{
+"data": "2026-06-15",
+"tipo": "feriado",
+"descricao": "Aniversário do Estado do Acre",
+"semestre": "2026.1"
+},
+{
+"data": "2026-06-20",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-07-04",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.1"
+},
+{
+"data": "2026-07-10",
+"tipo": "letivo",
+"descricao": "Término do semestre letivo 2026.1",
+"semestre": "2026.1"
+},
+{
+"data": "2026-07-13",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-13",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-14",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-14",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-15",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-15",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-16",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-16",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-17",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-17",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-18",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-18",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-19",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-19",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-20",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-20",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-21",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-21",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-22",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-22",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-23",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-23",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-24",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-24",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-25",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-25",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-26",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-26",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-27",
+"tipo": "ferias_docente",
+"descricao": "Férias docentes",
+"semestre": null
+},
+{
+"data": "2026-07-27",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-28",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-28",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-07-29",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-29",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-07-30",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-07-30",
+"tipo": "jornada_pedagogica",
+"descricao": "Jornada pedagógica",
+"semestre": null
+},
+{
+"data": "2026-07-31",
+"tipo": "ponto_facultativo",
+"descricao": "Ponto facultativo não letivo",
+"semestre": null
+},
+{
+"data": "2026-07-31",
+"tipo": "ferias_discente",
+"descricao": "Férias discentes",
+"semestre": null
+},
+{
+"data": "2026-08-03",
+"tipo": "letivo",
+"descricao": "Início do semestre letivo 2026.2",
+"semestre": "2026.2"
+},
+{
+"data": "2026-08-06",
+"tipo": "feriado",
+"descricao": "Início da Revolução Acreana",
+"semestre": "2026.2"
+},
+{
+"data": "2026-08-08",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-08-22",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-09-05",
+"tipo": "feriado",
+"descricao": "Dia da Amazônia",
+"semestre": "2026.2"
+},
+{
+"data": "2026-09-07",
+"tipo": "feriado",
+"descricao": "Independência do Brasil",
+"semestre": "2026.2"
+},
+{
+"data": "2026-09-12",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-09-25",
+"tipo": "feriado",
+"descricao": "Aniversário da Cidade",
+"semestre": "2026.2"
+},
+{
+"data": "2026-10-03",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-10-12",
+"tipo": "feriado",
+"descricao": "Nossa Senhora Aparecida",
+"semestre": "2026.2"
+},
+{
+"data": "2026-10-17",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-10-28",
+"tipo": "ponto_facultativo",
+"descricao": "Dia do Servidor Público (ponto facultativo letivo)",
+"semestre": "2026.2"
+},
+{
+"data": "2026-10-31",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-02",
+"tipo": "feriado",
+"descricao": "Finados",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-07",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-15",
+"tipo": "feriado",
+"descricao": "Proclamação da República",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-19",
+"tipo": "feriado",
+"descricao": "Tratado de Petrópolis",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-20",
+"tipo": "feriado",
+"descricao": "Dia Nacional da Consciência Negra",
+"semestre": "2026.2"
+},
+{
+"data": "2026-11-28",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-12-07",
+"tipo": "ponto_facultativo",
+"descricao": "Ponto facultativo não letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-12-08",
+"tipo": "feriado",
+"descricao": "Dia da Padroeira do Município",
+"semestre": "2026.2"
+},
+{
+"data": "2026-12-12",
+"tipo": "sabado_letivo",
+"descricao": "Sábado letivo",
+"semestre": "2026.2"
+},
+{
+"data": "2026-12-18",
+"tipo": "letivo",
+"descricao": "Término do semestre letivo 2026.2",
+"semestre": "2026.2"
+},
+{
+"data": "2026-12-24",
+"tipo": "ponto_facultativo",
+"descricao": "Véspera de Natal",
+"semestre": null
+},
+{
+"data": "2026-12-25",
+"tipo": "feriado",
+"descricao": "Natal",
+"semestre": null
+},
+{
+"data": "2026-12-31",
+"tipo": "ponto_facultativo",
+"descricao": "Véspera de Ano Novo",
+"semestre": null
+}
+]
+}
