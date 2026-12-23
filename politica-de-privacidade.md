@@ -6,7 +6,7 @@ Esta política explica como o aplicativo **Gestão Horários** (pacote `com.gest
 
 ## 1. Quem é o responsável
 
-O aplicativo é desenvolvido e mantido por um desenvolvedor independente (pessoa física), identificado como desenvolvedor na página do app no Google Play. Para qualquer dúvida sobre esta política, escreva para **rafonsoj@gmail.com**.
+O aplicativo é desenvolvido e mantido por **Renato Afonso**, desenvolvedor independente (pessoa física). Para qualquer dúvida sobre esta política, escreva para **rafonsoj@gmail.com**.
 
 ## 2. Quais dados o app guarda
 
